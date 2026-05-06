@@ -1,16 +1,66 @@
-## Hi there 👋
+# Hi, I'm a Final-Year B.Tech Student
 
-<!--
-**satenderar16/satenderar16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Tech student at Delhi Technological University (DTU)  
+Full Stack Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a passionate full-stack developer focused on building scalable, efficient, and user-friendly applications. I enjoy working across frontend, backend, databases, and system design.
+
+---
+
+## Skills
+
+### Programming Languages
+- JavaScript
+- Dart
+
+### Frontend / Mobile
+- Flutter
+- React.js
+
+---
+
+### Backend Development
+- Node.js
+- Express.js
+- RESTful API Development
+- Authentication & Authorization (JWT, OAuth basics)
+- Middleware Architecture
+- Microservices Basics
+- WebSocket (real-time communication basics)
+
+---
+
+### Databases & ORM
+- PostgreSQL
+- MongoDB
+- DBMS
+- Prisma ORM
+- Supabase
+- Neon
+
+---
+
+### System Design & Concepts
+- Object-Oriented Programming (OOP)
+- Operating Systems (OS)
+- Computer Networks (CN)
+- Scalable Backend Architecture
+- API Design Best Practices
+- Caching Concepts (Redis basics)
+
+---
+
+### Tools & DevOps
+- Git
+- GitHub
+- Docker
+- Environment Management (.env, config patterns)
+
+---
+
+## Connect with Me
+- GitHub: https://github.com/satenderar16
+- Email: satenderar1611@gmail.com
